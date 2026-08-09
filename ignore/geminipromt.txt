@@ -1,0 +1,5 @@
+Make a react native expo app in which the user lands on  a starting profession starting there is a plus button they click there are two option now 
+first to photo scan 2nd to scan in 3dgs We can click on any it open the normal arcore thing on every app like reality scan or kiri engine but
+they 700 picture limit they shoot picture they now click export  a popup comes in which it a button to download your project as zip
+and a google colab in which the user uploads the zip the google colab download tools and make it and give the download * it shoud be a master script*
+the user copy the commands open google colab paste the script , run it download their .glb or .ply if it was 3dgs.
